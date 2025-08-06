@@ -1,7 +1,7 @@
-import React from "react";
+
 import { FaUser } from "react-icons/fa";
 import { useAuth } from "../../context/authContext";
-import axios from "axios";
+
 
 const Summary = () => {
     const {user} = useAuth()

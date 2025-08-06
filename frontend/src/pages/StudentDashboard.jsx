@@ -1,4 +1,3 @@
-import React from "react"
 import StudentSidebar from "../components/studentDashboard/StudentSidebar"
 import {Outlet} from "react-router-dom"
 import Navbar from "../components/dashboard/Navbar"

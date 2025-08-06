@@ -1,6 +1,5 @@
-import React from 'react'
 import {NavLink} from "react-router-dom"
-import {FaTachometerAlt,FaUsers,FaCalendarAlt,FaBuilding,FaCogs} from 'react-icons/fa'
+import {FaTachometerAlt,FaUsers,FaBuilding,FaCogs} from 'react-icons/fa'
 import { useAuth } from '../../context/authContext'
 
 const StudentSidebar = ()=>{

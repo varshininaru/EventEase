@@ -1,4 +1,4 @@
-import React, { useState,useEffect } from 'react';
+import { useState,useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import axios from 'axios';
 
@@ -38,7 +38,7 @@ const StudentView = () =>{
             <h2 className='text-2xl font-bold md-8 mb-3 text-center'> Student Details </h2>
             <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                 <div>
-                <img className='rounded-full border w-72' src='https://media.istockphoto.com/id/2015429231/vector/vector-flat-illustration-in-black-color-avatar-user-profile-person-icon-profile-picture.jpg?s=612x612&w=0&k=20&c=Wu70OARg2npxWy5E22_ZLneabuTafvV_6avgYPhWOoU=' alt='img'/>
+                <img className='rounded-full border w-72' src='C:\Users\Varsh\OneDrive\Desktop\EventEase\MiniProject2\Event-Ease-Using-MERN-Stack\frontend\src\assets\Me2.jpeg' alt='img'/>
             </div>
             <div>
                 <div className='flex space-x-3 mb-2'>
